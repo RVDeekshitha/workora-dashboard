@@ -393,10 +393,11 @@ elif page == "Website Traffic":
             df[channel_col].astype(str).isin(selected_channels)
         ]
 
-    session_col = find_column(
+        session_col = find_column(
         df, ["SessionID"]
     )
-        user_col = find_column(
+
+    user_col = find_column(
         df, ["UserID", "VisitorID"]
     )
 
