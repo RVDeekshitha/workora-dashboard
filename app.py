@@ -646,7 +646,7 @@ elif page == "Regional Market":
         "Longitude",
         "MonthlySearchDemand",
         "ExistingCompetitors",
-        "MedianAnnualIncomeINRINR",
+        "MedianAnnualIncomeINR",
         "LeadConversionRate",
         "EstimatedAcquisitionCostINR",
     ]
