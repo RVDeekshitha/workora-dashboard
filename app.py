@@ -253,7 +253,7 @@ if page == "Executive Overview":
             st.metric("Overall Checkout Conversion", f"{overall_rate:.2f}%")
         else:
             st.metric("Checkout Conversion", "Data unavailable")
-                st.subheader("Dataset Overview")
+            st.subheader("Dataset Overview")
 
     summary = pd.DataFrame([
         {
